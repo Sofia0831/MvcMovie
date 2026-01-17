@@ -417,3 +417,4 @@ C:\Users\ACER\Documents\2. BYU\2026\CSE\Week 2\MvcMovie\bin\Debug\net10.0\runtim
 C:\Users\ACER\Documents\2. BYU\2026\CSE\Week 2\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.AssemblyReference.cache
 C:\Users\ACER\Documents\2. BYU\2026\CSE\Week 2\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.Up2Date
 C:\Users\ACER\Documents\2. BYU\2026\CSE\Week 2\MvcMovie\obj\Debug\net10.0\compressed\8151r5ozgn-{0}-u0qod7dd7g-u0qod7dd7g.gz
+C:\Users\ACER\Documents\2. BYU\2026\CSE\Week 2\MvcMovie\obj\Debug\net10.0\MvcMovie.sourcelink.json

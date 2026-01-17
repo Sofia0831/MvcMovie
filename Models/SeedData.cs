@@ -51,6 +51,54 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "PG",
                     Price = 3.99M
+                },
+                new Movie
+                {
+                    Title = "The Hobbit: An Unexpected Journey",
+                    ReleaseDate = DateTime.Parse("2012-12-14"),
+                    Genre = "Fantasy Adventure",
+                    Rating = "PG-13",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "The Hobbit: The Desolation of Smaug",
+                    ReleaseDate = DateTime.Parse("2013-12-13"),
+                    Genre = "Fantasy Adventure",
+                    Rating = "PG-13",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "The Hobbit: The Battle of the Five Armies",
+                    ReleaseDate = DateTime.Parse("2014-12-17"),
+                    Genre = "Fantasy Adventure",
+                    Rating = "PG-13",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "Lord of the Rings: The Fellowship of the Ring",
+                    ReleaseDate = DateTime.Parse("2001-12-19"),
+                    Genre = "Fantasy Adventure",
+                    Rating = "PG-13",
+                    Price = 20.99M
+                },
+                new Movie
+                {
+                    Title = "Lord of the Rings: The Two Towers",
+                    ReleaseDate = DateTime.Parse("2002-12-18"),
+                    Genre = "Fantasy Adventure",
+                    Rating = "PG-13",
+                    Price = 20.99M
+                },
+                new Movie
+                {
+                    Title = "Lord of the Rings: The Return of the King",
+                    ReleaseDate = DateTime.Parse("2003-12-17"),
+                    Genre = "Fantasy Adventure",
+                    Rating = "PG-13",
+                    Price = 20.99M
                 }
             );
             context.SaveChanges();
